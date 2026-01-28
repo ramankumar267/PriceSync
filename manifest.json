@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "PriceSync - Multi-Platform Tracker",
+  "version": "1.0",
+  "description": "Track prices across Amazon, Flipkart, Meesho, Myntra and AJIO.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "https://www.amazon.in/*",
+    "https://www.flipkart.com/*",
+    "https://www.meesho.com/*",
+    "https://www.myntra.com/*",
+    "https://www.ajio.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "action": {
+    "default_title": "PriceSync"
+  }
+}

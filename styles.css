@@ -1,0 +1,50 @@
+/* Main Widget Container */
+#pricesync-widget {
+    position: fixed;
+    top: 100px;
+    right: 20px;
+    width: 320px;
+    background: #ffffff;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    z-index: 2147483647; /* High z-index to stay on top */
+    border-radius: 12px;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+    border: 1px solid #e1e1e1;
+    animation: slideIn 0.5s ease;
+}
+
+/* Header */
+.ps-header {
+    background: #6c5ce7;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ps-header h3 { margin: 0; font-size: 16px; font-weight: 600; }
+.ps-close { background: none; border: none; color: white; cursor: pointer; font-size: 18px; }
+
+/* Stats Row */
+.ps-stats {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #eee;
+}
+.ps-stat-box { text-align: center; flex: 1; border-right: 1px solid #ddd; }
+.ps-stat-box:last-child { border-right: none; }
+.stat-label { font-size: 10px; color: #666; text-transform: uppercase; display: block; }
+.stat-val { font-size: 14px; font-weight: bold; }
+.val-green { color: #00b894; } 
+.val-blue { color: #0984e3; }  
+.val-red { color: #d63031; }   
+
+/* Table */
+.ps-table { width: 100%; border-collapse: collapse; }
+.ps-table td { padding: 10px; font-size: 13px; border-bottom: 1px solid #f0f0f0; }
+.ps-platform { font-weight: 600; display: flex; align-items: center; gap: 5px; }
+
+@keyframes slideIn { from { transform: translateX(120%); } to { transform: translateX(0); } }
